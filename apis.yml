@@ -17,8 +17,11 @@ accessModel:
   public: false
   label: Unknown
   confidence: low
-  source: []
-  generated: '2026-07-22'
+  source:
+  - authentication
+  - rate-limits
+  - security
+  generated: '2026-11-02'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mystars-faas-fulfilment-api.png
 name: MyStars FaaS — Fulfilment API
