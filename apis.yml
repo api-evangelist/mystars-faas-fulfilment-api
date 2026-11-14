@@ -21,7 +21,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/mystars-faas-fulfilment-api.png
 name: MyStars FaaS — Fulfilment API
@@ -46,7 +46,7 @@ tags:
 - Fulfilment
 - Digital Goods
 - Non-Custodial
-- no-kyc
+- NoKYC
 tags_raw:
 - telegram
 - telegram-stars
@@ -206,6 +206,14 @@ common:
   url: https://t.me/my_stars_tg_bot
 - type: GitHubOrganization
   url: https://github.com/mystars-tg
+- type: UsageTerms
+  url: terms/mystars-faas-fulfilment-api-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/mystars-faas-fulfilment-api-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/mystars-faas-fulfilment-api-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/mystars-faas-fulfilment-api-ai-preferences.yml
 x-enrichment:
   date: '2026-09-03'
   status: enriched
